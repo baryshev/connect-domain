@@ -7,7 +7,7 @@
 	"main" : "index",
 	"repository": {
 		"type": "git",
-		"url": "git://github.com/baryshev/connect-domain.git"
+		"url": "git+https://github.com/baryshev/connect-domain.git"
 	},
 	"devDependencies": {
 		"should": "*",
